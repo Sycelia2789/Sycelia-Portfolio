@@ -1,0 +1,25 @@
+---
+import { site } from "../../lib/site";
+import { withBasePath } from "../../lib/paths";
+import ScrollWords from "../ScrollWords.astro";
+import Icon from "../Icon.astro";
+const { contact } = site;
+---
+<section id="contact" class="contact container">
+  <div class="contact-main">
+    <div class="contact-left">
+      <ScrollWords as="h2" class="h2 balance" text={contact.heading} />
+      <div class="contact-card">
+        <a class="body contact-phone" href={site.phone.href} aria-label={`Appeler le ${site.phone.label}`}>
+          <Icon name="phone" size={18} stroke={1.7} />
+          {site.phone.label}
+        </a>
+      </div>
+    </div>
+    <div class="contact-right">
+      <p class="body-sb" style="color: var(--grey)">{contact.label}</p>
+      <p class="body balance">{contact.text}</p>
+        
+    </div>
+  </div>
+</section>

@@ -1,0 +1,23 @@
+---
+import Base from "../layouts/Base.astro";
+import Topbar from "../components/Topbar.astro";
+import Footer from "../components/sections/Footer.astro";
+import ScrollRing from "../components/ScrollRing.astro";
+import Icon from "../components/Icon.astro";
+import { site } from "../lib/site";
+import { withBasePath } from "../lib/paths";
+---
+<Base title={`Page introuvable | ${site.name}`}>
+  <Topbar path="/404" />
+  <main>
+    <section class="nf-hero">
+      <ScrollRing images={site.ring} radius={360} scrollSpeed={0.02} autoSpin={2} />
+      <div class="nf-content">
+        <h1 class="h1">Page introuvable</h1>
+        <p class="body muted balance nf-text">La page que vous recherchez n’existe pas ou a peut-être été déplacée. Revenons à l’accueil.</p>
+        <a class="btn" href={withBasePath("/")}><span class="body-sb">Retour à l’accueil</span><Icon name="arrow-up-right" size={20} /></a>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Base>
