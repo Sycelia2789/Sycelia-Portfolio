@@ -46,7 +46,7 @@ const hasBody = Boolean(project.body?.trim());
       </div>
     </section>
     <div class="project-showcase-wrap">
-      <div class="project-showcase"><img src={withBasePath(p.showcase)} alt={p.showcaseAlt} loading="lazy" /></div>
+      <div class={project.id === "lumen" ? "project-showcase project-showcase--musilac" : "project-showcase"}><img src={withBasePath(p.showcase)} alt={p.showcaseAlt} loading="lazy" /></div>
     </div>
     {next && (
       <section class="next-project">

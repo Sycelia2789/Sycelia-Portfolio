@@ -7,7 +7,7 @@ role: "Système de design et conception d’interface"
 timeline: "1 semaine"
 year: "2025-2026"
 overview: "Refonte de l’interface mobile de Spotify afin d’améliorer l’expérience utilisateur."
-challenge: "Comprendre le fonctionnement de la plateforme et concevoir une interface fonctionnelle et harmonieuse."
+challenge: "Comprendre le fonctionnement de la plateforme et concevoir une interface fonctionnelle et optimal."
 cover:  /assets/Free-iphone-air.png
 coverAlt: "Maquette de l’application Spotify sur un téléphone"
 showcase: /assets/image.png
