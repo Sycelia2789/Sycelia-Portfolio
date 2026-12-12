@@ -9,7 +9,7 @@
   <a href="https://buy.polar.sh/polar_cl_C7mCmNfCQK9xTynrq5u0t4I4CpMoRc5tN5UCB3mx56l?utm_source=github&utm_medium=readme&utm_campaign=elias-vent"><b>All Astro Themes</b></a>
 </p>
 
-# Portfolio personnel exposant mes meilleurs projets template utilisé ( elias-vent ) 🥳
+# Portfolio exposant mes meilleurs projets template utilisé ( elias-vent ) 🥳
 - Projets présntés ;
 - Abercrombie : Marque de prêt-à-porter
 - Outfit planner : Concepteur de tenues
