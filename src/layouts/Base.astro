@@ -16,7 +16,7 @@ interface Props {
 const defaultTitle = `${site.name} | ${site.role}`;
 const {
   title = defaultTitle,
-  description = "Un site qui met en avant mon travail et mes compétences.",
+  description = "Bienvenue sur mon portfolio, designer UX/UI junior à Paris. Découvrez ses projets d’étude en conception d’interface, parcours utilisateur et direction artistique.",
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(withBasePath("/assets/og.jpg"), Astro.site);
@@ -32,7 +32,8 @@ const storeBadge = import.meta.env.PUBLIC_STORE_BADGE === "true";
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="icon" type="image/jpeg" href={withBasePath("/assets/Photo.jpg")} />
+    <link rel="icon" type="image/png" sizes="512x512" href={withBasePath("/favicon.png")} />
+    <link rel="apple-touch-icon" sizes="512x512" href={withBasePath("/favicon.png")} />
     <meta name="theme-color" content="#121212" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />

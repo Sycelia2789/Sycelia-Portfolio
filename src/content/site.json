@@ -1,12 +1,12 @@
 {
   "name": "Sycelia",
-  "role": "Designer produit",
-  "tagline": "Je conçois des interfaces innovantes et efficaces.",
+  "role": "Designer UX/UI junior",
+  "tagline": "Je conçois des interfaces claires et cohérentes, en reliant parcours utilisateur et direction visuelle.",
   "email": "sycelia@icloud.com",
   "phone": { "label": "+33 7 85 61 19 56", "href": "tel:+33785611956" },
   "year": "2026",
   "nav": [
-    { "label": "Accueil", "href": "/" },
+    { "label": "Projets", "href": "/#work" },
     { "label": "À propos", "href": "/#about-alt" },
     { "label": "Contact", "href": "/#contact" }
   ],
@@ -19,31 +19,22 @@
     { "label": "LinkedIn", "href": "https://www.linkedin.com/in/sycelia" }
   ],
   "about": {
-    "statement": "Créative et passionnée, je conçois des interfaces innovantes et utiles pour des start-up et des marques internationales. Je simplifie les produits complexes et crée des expériences fluides et intuitives.",
-    "bio": "Bonjour, je m'appelle Sycelia. Je suis designer produit à Paris.",
-    "contactLead": "Un projet en tête ? Une idée à partager ? Des questions sur le design, l’animation ou le code ?",
-    "contactTail": "Parlons-en 😊."
+    "statement": "Je construis mon parcours en design UX/UI à travers des projets personnels, sans commande client. J’aime transformer une idée en interface lisible, soignée et facile à comprendre.",
+    "bio": "Bonjour, je m’appelle Sycelia. Je suis designer UX/UI junior à Paris et je recherche une première opportunité pour apprendre au sein d’une équipe et contribuer à des produits numériques utiles.",
+    "contactLead": "Vous recrutez un profil junior ou souhaitez échanger au sujet de mon portfolio ?",
+    "contactTail": "Je serais ravie d’en discuter."
   },
-  "awards": [
-    { "project": "YUMO", "award": "SITE OF THE DAY", "year": "2025", "cover": "/assets/award-pace.webp", "alt": "Interface d’une application mobile" },
-    { "project": "BLABLA", "award": "DEVELOPER AWARD", "year": "2023", "cover": "/assets/award-fauna.webp", "alt": "Logo présenté sur une canette" },
-    { "project": "LUMEN", "award": "SITE OF THE DAY", "year": "2024", "cover": "/assets/award-lumen.webp", "alt": "Tableau de bord affiché sur un ordinateur portable" },
-    { "project": "NOVA", "award": "FWA OF THE DAY", "year": "2022", "cover": "/assets/award-nova.webp", "alt": "Tableau de bord affiché sur un téléphone" },
-    { "project": "HALO", "award": "CSS DESIGN AWARD", "year": "2023", "cover": "/assets/award-halo.webp", "alt": "Maquettes d’interface" },
-    { "project": "ORBIT", "award": "SITE OF THE DAY", "year": "2024", "cover": "/assets/award-orbit.webp", "alt": "Tableau de bord affiché sur une tablette" },
-    { "project": "Plusieurs projets", "award": "9 MENTIONS HONORABLES", "year": "2019–2025", "cover": "/assets/award-various.webp", "alt": "Tableau de bord affiché sur une tablette" }
-  ],
   "principles": [
-    { "title": "Une recherche approfondie", "description": "Prendre le temps de comprendre les besoins des utilisateurs et les contraintes du projet.", "icon": "target", "image": "/assets/principle-1.webp", "alt": "Blurred charcoal and cream abstract streaks" },
-    { "title": "De la créativité, avec méthode", "description": "J’aime m’investir pleinement dans mon travail et m’appuyer sur une méthode claire, adaptée aux besoins de chaque client.", "icon": "sparkles", "image": "/assets/principle-2.webp", "alt": "Blurred blue-grey abstract streaks" },
-    { "title": "Un parcours utilisateur simplifié", "description": "Je conçois des expériences simples et intuitives.", "icon": "smile", "image": "/assets/principle-3.webp", "alt": "Blurred green abstract streaks" },
-    { "title": "Curieuse et toujours à jour", "description": "Je suis les nouvelles tendances et les idées émergentes pour que votre produit reste actuel.", "icon": "compass", "image": "/assets/principle-4.webp", "alt": "Blurred orange abstract streaks" }
+    { "title": "Partir du besoin", "description": "Je cherche d’abord à clarifier le problème, le contexte et les personnes auxquelles l’interface s’adresse.", "icon": "target", "image": "/assets/principle-1.webp", "alt": "Composition abstraite sombre et claire" },
+    { "title": "Explorer des pistes", "description": "Je compare plusieurs directions avant de préciser une solution visuelle adaptée au sujet.", "icon": "sparkles", "image": "/assets/principle-2.webp", "alt": "Composition abstraite bleu-gris" },
+    { "title": "Soigner les détails", "description": "Je veille à la hiérarchie, à la lisibilité et à la cohérence des éléments d’interface.", "icon": "smile", "image": "/assets/principle-3.webp", "alt": "Composition abstraite verte" },
+    { "title": "Apprendre en continu", "description": "Chaque projet est l’occasion de développer ma pratique et de prendre en compte les retours.", "icon": "compass", "image": "/assets/principle-4.webp", "alt": "Composition abstraite orange" }
   ],
-  "ticker": "DESIGN · ILLUSTRATION · CODE · ET BIEN D’AUTRES CHOSES",
+  "ticker": "UX · UI · PARCOURS UTILISATEUR · MAQUETTES · IDENTITÉ VISUELLE",
   "services": [
-    { "name": "Design produit", "image": "/assets/orbit-5.webp", "alt": "Analytics dashboard on a laptop resting on a rock", "captions": ["Interfaces web et mobile", "Parcours utilisateurs", "Prototypage"] },
-    { "name": "Systèmes de design", "image": "/assets/orbit-4.webp", "alt": "Analytics dashboard on a desktop monitor with cacti", "captions": ["Bibliothèques de composants", "Fondations et styles", "Documentation"] },
-    { "name": "Identité et web", "image": "/assets/orbit-3.webp", "alt": "Health platform landing page on a laptop", "captions": ["Identité visuelle", "Sites web", "Création sur Framer"] }
+    { "name": "Conception d’interface", "description": "Maquettes mobiles et cohérence visuelle des écrans." },
+    { "name": "Parcours et logique", "description": "Réflexion sur les étapes d’un parcours et les règles qui structurent un outil." },
+    { "name": "Direction artistique", "description": "Exploration d’univers graphiques et déclinaisons sur plusieurs supports." }
   ],
   "gallery": {
     "heading": "Chaque projet est une nouvelle étape — ",
@@ -64,16 +55,14 @@
     ]
   },
   "faq": [
-    { "q": "Quels types de projets prenez-vous en charge ?", "a": "Je conçois des produits numériques et leurs animations d’interface, principalement pour des start-up qui préparent un lancement ou des équipes qui repensent une expérience clé. Les missions associent souvent design produit, animation et système de design." },
-    { "q": "Comment se déroule une collaboration ?", "a": "Je travaille à distance depuis Paris, par étapes concentrées. Un projet dure généralement de six à dix semaines : une phase de recherche et de cadrage, puis des cycles de conception ponctués de points hebdomadaires. La mission se termine par la transmission des fichiers, des spécifications d’animation et d’un système que votre équipe pourra faire évoluer." },
-    { "q": "Travaillez-vous avec des équipes de développement ?", "a": "Oui. Je conçois des composants, des états d’interface et des spécifications d’animation prêts à être intégrés. Je reste impliquée pendant le développement pour veiller à ce que le résultat corresponde à la conception. Je peux aussi réaliser l’intégration front-end." },
-    { "q": "Quel est le coût d’un projet ?", "a": "Chaque projet fait l’objet d’un devis forfaitaire établi selon son périmètre. Des accompagnements récurrents sont possibles lorsque les besoins en design produit se prolongent." },
-    { "q": "Quand pouvez-vous commencer ?", "a": "En général, sous deux à quatre semaines. Envoyez-moi quelques lignes via le formulaire ci-dessous : je vous répondrai sous une journée pour vous indiquer mes disponibilités et la suite des échanges." }
+    { "q": "Quel poste recherchez-vous ?", "a": "Je recherche une première opportunité en design UX/UI, au sein d’une équipe où je pourrai contribuer aux interfaces et continuer à progresser." },
+    { "q": "Les projets présentés sont-ils des projets clients ?", "a": "Non, tous les projets présentés sont personnels et sans commande client. Musilac a été réalisé collectivement dans le cadre d’un workshop. Les pages de projets précisent leur contexte." },
+    { "q": "Comment vous contacter ?", "a": "Vous pouvez m’écrire à sycelia@icloud.com ou consulter mon CV depuis le lien en bas de page." }
   ],
   "contact": {
-    "heading": "Envie d’un nouveau projet ?",
-    "label": "Parlons-en !",
-    "text": "Je serais ravie de collaborer avec vous."
+    "heading": "Un premier projet en tête ? discutons-en !",
+    "label": "Je suis disponible  pour une prochaine mission ou une première prise de contact.",
+    "text": "Découvrez mon CV ou contactez-moi par e-mail. Je serai ravie de vous présenter ma démarche et mes projets."
   },
   "ring": ["/assets/ring-1.webp", "/assets/ring-2.webp", "/assets/ring-3.webp", "/assets/ring-4.webp", "/assets/ring-5.webp", "/assets/ring-6.webp", "/assets/ring-7.webp"]
 }

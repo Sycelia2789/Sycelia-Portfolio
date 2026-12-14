@@ -1,38 +1,16 @@
 ---
 import { site } from "../../lib/site";
-import { withBasePath } from "../../lib/paths";
-import ScrollWords from "../ScrollWords.astro";
-import ScrollFade from "../ScrollFade.astro";
-const { about } = site;
 ---
-<section id="about-alt" class="about">
-  <div class="about-stage">
-    <div class="about-parallax" data-parallax>
-      <div class="about-media">
-        <img src={withBasePath("/assets/verre-orange-strie.jpeg")} alt={`${site.name}, ${site.role.toLowerCase()}`} loading="lazy" />
-      </div>
+<section id="about-alt" class="about-section">
+  <div class="about-layout container">
+    <div class="about-title">
+      <p class="body muted">À PROPOS</p>
+      <h2 class="h2">Hello.👋🏽</h2>
     </div>
-    <div class="about-scrim" aria-hidden="true"></div>
-    <div class="about-content">
-      <div class="about-statement-row container">
-        <div class="about-statement">
-          <ScrollWords as="h3" class="h5 balance" text={about.statement} />
-        </div>
-      </div>
-      <div class="about-bio-row container">
-        <div class="about-bio-col">
-          <p class="body muted">À PROPOS</p>
-          <ScrollFade>
-            <div class="about-paragraphs">
-              <p class="body balance">{about.bio}</p>
-              <p class="body balance">
-                {about.contactLead} <a href={`mailto:${site.email}`} style="color: var(--white)">{site.email}</a> {about.contactTail}
-              </p>
-            </div>
-          </ScrollFade>
-          <p class="body muted">{site.name.toUpperCase()} — {site.year}</p>
-        </div>
-      </div>
+    <div class="about-copy">
+      <p class="body">{site.about.bio}</p>
+      <p class="body muted">{site.about.statement}</p>
+      <p class="body muted">{site.about.contactLead} <a href={`mailto:${site.email}`}>{site.email}</a></p>
     </div>
   </div>
 </section>

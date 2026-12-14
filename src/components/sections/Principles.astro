@@ -1,6 +1,5 @@
 ---
 import { site } from "../../lib/site";
-import { withBasePath } from "../../lib/paths";
 import ScrollWords from "../ScrollWords.astro";
 
 const icons: Record<string, string> = {
@@ -15,22 +14,15 @@ const icons: Record<string, string> = {
 ---
 <section class="principles container">
   <div class="principles-header">
-    <ScrollWords as="h2" class="h2 balance principles-heading" text={`Voici ${site.principles.length} engagements auxquels vous pouvez vous attendre de ma part`} />
+    <ScrollWords as="h2" class="h2 balance principles-heading" text="Quelques repères dans ma façon de concevoir" />
   </div>
   <div class="principles-cards">
     {site.principles.map((c) => (
-      <div class="pcard" data-pcard>
-        <div class="pcard-inner">
-          <div class="pcard-face pcard-front">
-            <h3>{c.title}</h3>
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={icons[c.icon] ?? icons.target} />
-          </div>
-          <div class="pcard-face pcard-back">
-            <img src={withBasePath(c.image)} alt={c.alt} loading="lazy" />
-            <p>{c.description}</p>
-          </div>
-        </div>
-      </div>
+      <article class="principle-note">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={icons[c.icon] ?? icons.target} />
+        <h3 class="h4">{c.title}</h3>
+        <p class="body muted">{c.description}</p>
+      </article>
     ))}
   </div>
 </section>
